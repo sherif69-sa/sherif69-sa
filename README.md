@@ -76,28 +76,13 @@ review_decision:
 
 ## Flagship project — DevS69 SDETKit
 
-**DevS69 SDETKit** is my main public engineering project.
+**SDETKit answers one question before a change ships: is it safe?**
 
-It is a local-first reliability platform direction for Python SDET workflows, CI diagnosis, failure evidence, proof artifacts, safety gates, trajectory memory, and PR-quality reporting.
+It runs the project's own tests, linters and type checks, looks for leaked secrets, risky dependencies and weakened tests, and gives one verdict (SHIP, REVIEW, NO_SHIP or NOT_RUN) with the evidence and a fix for every problem. A check that did not run is NOT_RUN, never a pass.
+
+It is tested with planted defects in five languages and a weekly run on real open-source repositories.
 
 Repository: **https://github.com/sherif69-sa/DevS69-sdetkit**
-
-<p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/devs69_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/devs69_light.svg">
-  <img src="./assets/devs69_light.svg" alt="DevS69 SDETKit reliability platform map" width="100%">
-</picture>
-</p>
-
-| Component | Product role |
-| --- | --- |
-| **FailureVectorEngine** | extracts the first real failure and turns it into structured evidence |
-| **SafetyGate** | decides safe-fix eligibility and keeps unknown/risky work review-first |
-| **TrajectoryStore / RepoMemory** | records action → response → diagnosis → proof → outcome |
-| **ReplayableBenchmarkHarness** | evaluates no-op, oracle, and unsafe repair scenarios |
-| **ProtectedVerifier** | independently checks patch scope, proof validity, and anti-cheat boundaries |
-| **PRReporter / PatchScorer** | renders exact failure, safety decision, proof, next action, and repair score |
 
 ---
 
